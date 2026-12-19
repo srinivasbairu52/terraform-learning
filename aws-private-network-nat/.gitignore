@@ -1,0 +1,13 @@
+# Terraform (for the future IaC phase)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
